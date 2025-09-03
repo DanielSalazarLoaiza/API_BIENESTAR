@@ -1,23 +1,29 @@
 {
   "development": {
-    "username": "postgres",
-    "password": "geral1304",
-    "database": "mibienestarsena",
-    "host": "127.0.0.1",
-    "dialect": "postgres"
-  },
-  "test": {
     "username": "root",
-    "password": null,
-    "database": "database_test",
+    "password": "",
+    "database": "api_bienestar_slzr",
     "host": "127.0.0.1",
     "dialect": "mysql"
   },
+  "test": {
+    "username": "slzr",
+    "password": "54o3CDDjbS00w57xIo2mgswTfl5Az07v",
+    "database": "api_bienestar_slzr",
+    "host": "dpg-d2rr3bbipnbc73dosk80-a",
+    "dialect": "postgres",
+    "dialectOptions": {
+      "ssl": {
+        "require": true,
+        "rejectUnauthorized": false
+      }
+    }
+  },
   "production": {
-    "username": "adso2873707",
-    "password": "L6X4fAF2afzyPLXJqhlo07DbCVIZFKUs",
-    "database": "mibienestarsena_k211",
-    "host": "dpg-d2qj496r433s73ectrm0-a",
+    "username": "slzr",
+    "password": "54o3CDDjbS00w57xIo2mgswTfl5Az07v",
+    "database": "api_bienestar_slzr",
+    "host": "dpg-d2rr3bbipnbc73dosk80-a",
     "dialect": "postgres",
     "dialectOptions": {
       "ssl": {

@@ -5,7 +5,7 @@
   "keywords": [],
   "author": "",
   "license": "ISC",
-  "description": "",
+  "description": "Proyecto API BIENESTAR Render",
   "dependencies": {
     "body-parser": "^2.2.0",
     "cors": "^2.8.5",
